@@ -19,12 +19,12 @@ Consult with veterinarians and veterinary clinics to participate in the project
 **apr, 2021**
 Aps token Listing on exchanges
 
-**may, 2021**
--The first case is introduced 
--Treatment process and medical records published
-
 **jun, 2021**
 Converse with clinics for worldwide representation
+
+**jul, 2021**
+-The first case is introduced 
+-Treatment process and medical records published
 
 **dec, 2021**
 Establish animal welfare clinics in poor countries
